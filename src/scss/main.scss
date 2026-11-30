@@ -8,7 +8,7 @@ $color_lobby: #449188;
 
 #app {
   padding-top: 70px;
-  &.tabA, &.tabB {
+  &.tabA, &.tabB, &.procurement  {
     @media only screen and (min-width: 992px) {
       padding-top: 150px;
     }
@@ -41,8 +41,16 @@ $color_lobby: #449188;
     &.active, &:hover {
       color: #0f4c79;
     }
+    @media only screen and (max-width: 1600px) {
+      font-size: 14px;
+    }
     @media only screen and (max-width: 769px) {
       font-size: 14px;
+    }
+    &.dropdown-toggle, &.nav-link {
+      @media only screen and (max-width: 991px) {
+        padding: 10px !important;
+      }
     }
   }
   .dropdown-item {
@@ -51,6 +59,9 @@ $color_lobby: #449188;
   .icon-btn {
     vertical-align: middle;
     cursor: pointer;
+    @media only screen and (max-width: 991px) {
+      padding: 10px !important;
+    }
     &.info-btn {
       color: #fff;
       &.active {
@@ -103,8 +114,13 @@ $color_lobby: #449188;
   padding: 30px 70px 20px 20px;
   position: relative;
   h1 {
-    font-size: 30px;
+    font-size: 22px;
     margin-bottom: 20px;
+    font-weight: 600;
+    .iw-main-title {
+      font-weight: 400;
+      font-size: 25px;
+    }
   }
   a {
     color: #eee;
@@ -473,7 +489,7 @@ $color_lobby: #449188;
     -webkit-transform: translateY(-50%);
       -ms-transform: translateY(-50%);
           transform: translateY(-50%);
-          @media only screen and (max-width: 767px) {
+    @media only screen and (max-width: 767px) {
       position: relative;
       width: 100%;
       right: 0;
@@ -486,6 +502,10 @@ $color_lobby: #449188;
       cursor: pointer;
       position: relative;
       vertical-align: middle;
+      @media only screen and (max-width: 991px) and (min-width: 769px) {
+        top: -8px;
+        right: -10px;
+      }
       i {
         font-size: 35px;
         vertical-align: middle;
@@ -537,6 +557,11 @@ $color_lobby: #449188;
 #detailsModal {
   padding: 0 10px !important;
   z-index: 10000;
+  .diputado-notes {
+    background: #eee;
+    padding: 10px;
+    margin-bottom: 15px;
+  }
   .modal-dialog {
     max-width: 1000px;
   }
@@ -835,22 +860,26 @@ table.dataTable tbody tr:hover {
 }
 
 /* Toggle last row of charts button */
-.toggle-btn-container, .mandate-select-container {
+.toggle-btn-container, .mandate-select-container, .years-select-container, .section-select-container {
   text-align: left;
-  padding: 0px 10px;
+  padding: 5px 10px;
   margin-bottom: 20px;
   button, .link-button {
+    display: inline-block;
     border: none;
     color: #fff;
     background: #2a7aae;
     border-radius: 2px;
-    padding: 5px 15px;
-    font-size: 20px;
-    font-weight: 400;
+    padding: 10px 15px;
+    font-size: 15px;
+    font-weight: 600;
     cursor: pointer;
     transition: all .4s;
     &:hover {
       background: #1a6a9e;
+    }
+    @media only screen and (max-width: 991px) {
+      margin-bottom: 5px;
     }
   }
   .link-button {
@@ -1004,6 +1033,9 @@ table.dataTable tbody tr:hover {
 .photo {
   max-width: 200px;
 }
+.photo-small {
+  max-width: 150px;
+}
 
 .last-update {
   padding: 0 15px;
@@ -1126,6 +1158,21 @@ table.dataTable tbody tr:hover {
   }
 }
 
+/* Disclaimer area for Tab A */
+.disclaimer-box {
+  text-align: left;
+  background: #fff;
+  padding: 20px 25px;
+  .disclaimer-box-title {
+    font-weight: 600;
+    margin-bottom: 5px;
+    color: #cf2b3c;
+  }
+  .disclaimer-box-text {
+    font-size: 14px;
+  }
+}
+
 /* DC legend vertical alignment fix */
 .dc-legend{
   .dc-legend-item {
@@ -1136,6 +1183,237 @@ table.dataTable tbody tr:hover {
       rect  {
         y: 0px !important;
       }
+    }
+  }
+}
+.dc-chart .selected path, .dc-chart .selected circle  {
+  stroke-width: 2;
+}
+
+
+/* PROCUREMENT SECTION */
+.procurement {
+  .years-select-container {
+    margin-bottom: 20px;
+    .link-button {
+      margin-right: 10px;
+    }
+  }
+  .section-select-container {
+    margin-bottom: 10px;
+    margin-top: -10px;
+    .link-button {
+      display: inline-block;
+      padding: 10px 10px;
+      text-align: center;
+      width: 182px;
+      margin-right: 7px;
+    }
+  }
+  g.region {
+    path{
+      stroke: #fff;
+      stroke-width: 0.5;
+    }
+  }
+  .chart-container {
+    &.procurement_1 {
+      height: 500px;
+    }
+    &.procurement_2 {
+      height: 400px;
+    }
+    &.procurement_3 {
+      height: 500px;
+    }
+  }
+  .map-info {
+    text-align: left;
+    padding: 10px 10px 10px 10px;
+    position: absolute;
+    left: 30px;
+    bottom: 15px;
+    border-radius: 4px;
+    background: rgba(200,200,200,0.5);
+    font-size: 12px;
+    max-width: 120px;
+    color: #555;
+    //text-transform: uppercase;
+  }
+  .map-buttons {
+    text-align: right;
+    padding: 10px 30px 0 20px;
+    position: absolute;
+    right: 0px;
+    bottom: 0px;
+    button {
+      border: none;
+      color: #fff;
+      display: inline-block;
+      margin: 5px 0px 15px 5px;
+      padding: 5px 15px;
+      border-radius: 20px;
+      font-size: 13px;
+      font-weight: 600;
+      background: #3b95d0;
+      background: #aaa;
+      cursor: pointer;
+      &.active {
+        background: #2a7aae;
+      }
+      &.zoombutton {
+        border-radius: 4px;
+        font-size: 20px;
+        padding: 3px 0px;
+        text-align: center;
+        width: 30px;
+        height: 30px;
+        vertical-align: middle;
+        &#mapzoomout {
+          
+        }
+      }
+    }
+  }
+  .dc-data-table {
+    th, td {
+      font-size: 13px;
+      &.center {
+        text-align: center;
+      }
+    }
+  }
+  .redflag-img {
+    width: 15px;
+    margin-right: 2px;
+  }
+  #detailsModal {
+    .details-line {
+      padding: 2px 0;
+      a {
+        text-decoration: underline;
+      }
+    }
+    .tender-section-title {
+      font-weight: 600;
+      font-size: 18px;
+    }
+    .modal-title {
+      .modal-title-id {
+        font-size: 20px;
+        color: #2e7db0;
+      }
+      .modal-title-subject {
+        font-size: 15px;
+      }
+    }
+    .details-flags-container {
+      //border: 1px solid #ccc;
+      padding: 15px 20px;
+      border-radius: 10px;
+      margin: 20px auto;
+      background: #eee;
+      .details-flags-title {
+        font-weight: 600;
+        font-size: 16px;
+        margin-bottom: 10px;
+        text-transform: uppercase;
+      }
+      .details-flags-tag {
+        display: inline-block;
+        margin: 5px;
+        border-radius: 5px;
+        background: #ccc;
+        padding: 2px 15px;
+        //text-transform: uppercase;
+        font-weight: 600;
+        font-size: 14px;
+        &.red {
+          background: #f43461;
+        }
+        &.yellow {
+          background: #f4ba34;
+        }
+      }
+    }
+  }
+}
+
+/* COOKIE NOTICE */
+#cookie-banner {
+  position: fixed;
+  bottom: 20px;
+  left: 20px;
+  right: 20px;
+  max-width: 720px;
+  margin: auto;
+  background: #1f1f1f;
+  color: #fff;
+  padding: 18px;
+  border-radius: 10px;
+  box-shadow: 0 8px 25px rgba(0,0,0,.25);
+  font-family: Arial, sans-serif;
+  font-size: 14px;
+  line-height: 1.45;
+  z-index: 99999;
+  text-align: left;
+  &.hidden {
+    display: none;
+  }
+  a {
+    color: #9fd3ff;
+    text-decoration: underline;
+  }
+}
+.cookie-actions {
+  margin-top: 14px;
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+.cookie-btn {
+  border: none;
+  padding: 10px 16px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 14px;
+  &.accept {
+    background: #2f9e44;
+    color: white;
+  }
+  &.reject {
+    background: #555;
+    color: white;
+  }
+  &.settings {
+    background: #2b6cb0;
+    color: white;
+  }
+}
+#cookie-settings-link {
+  position: fixed;
+  bottom: 10px;
+  right: 10px;
+  font-size: 12px;
+  font-family: Arial, sans-serif;
+  z-index: 10001;
+  //display: none;
+  @media only screen and (min-width: 992px) {
+    bottom: 10px;
+    right: 20px;
+  }
+  button {
+    background: none;
+    color: #eee;
+    border-radius: 5px;
+    border: none;
+    cursor: pointer;
+    text-decoration: underline;
+    @media only screen and (min-width: 992px) {
+      background: #eee;
+      border-radius: 5px;
+      border: none;
+      color: #666;
     }
   }
 }

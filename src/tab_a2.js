@@ -55,11 +55,11 @@ var vuedata = {
       info: 'Distribución de Diputados según Actividades Pasadas. Haga clic en los diferentes rangos y valores para ver el número de Diputados incluidos'
     },
     foundations: {
-      title: 'Fundaciones y otras asociaciones',
+      title: 'Fundaciones u otras asociaciones',
       info: 'Distribución de Diputados según fundaciones y otras asociaciones a las que hagan aportes. Haga clic en los diferentes rangos y valores para ver el número de Diputados incluidos.'
     },
     donations: {
-      title: 'Donaciones, obsequios y otros beneficios no remunerados',
+      title: 'Donaciones, obsequios u otros beneficios no remunerados',
       info: 'Distribución de Diputados según donaciones, obsequios y otros beneficios no remunerados que hayan declarado. Haga clic en los diferentes rangos y valores para ver el número de Diputados incluidos.'
     },
     observations: {
@@ -70,7 +70,7 @@ var vuedata = {
       chart: null,
       type: 'table',
       title: 'Renta',
-      info: 'Haga clic en cualquier Diputado o Senador para ver los datos de su última declaración de intereses económicos de cada parlamentario de la Legislatura XIV.'
+      info: 'Haga clic en cualquier Diputado o Senador para ver los datos de su última declaración de intereses económicos de cada parlamentario de la Legislatura XV.'
     }
   },
   selectedElement: { "P": "", "Sub": ""},
@@ -247,16 +247,16 @@ var vuedata = {
       "GMx":"#A2A9B1"
     },
     groups: {
-      "GP. Socialista":"#E9202C",
-      "GP. VOX":"#63BE21",
-      "GP. Vasco (EAJ-PNV)":"#ddd",
-      "GP. Euskal Herria Bildu":"#96F350",
-      "GP. Popular en el congreso":"#0BB2FF",
-      "GP. Plural":"#0DDF81",
-      "GP. Ciudadanos":"#008000",
-      "GP. Confederal De Unidas Podemos-En Comú Podem-Galicia En Común":"#672F6C",
-      "GP. Republicano":"#FFB232",
-      "GP. Mixto":"#A2A9B1",
+      "GP Socialista":"#E9202C",
+      "GP VOX":"#63BE21",
+      "GP Vasco (EAJ-PNV)":"#ddd",
+      "GP Euskal Herria Bildu":"#96F350",
+      "GP Popular en el congreso":"#0BB2FF",
+      "GP Plural":"#0DDF81",
+      "GP Ciudadanos":"#008000",
+      "GP Confederal De Unidas Podemos-En Comú Podem-Galicia En Común":"#672F6C",
+      "GP Republicano":"#FFB232",
+      "GP Mixto":"#A2A9B1",
       "Grupo Parlamentario Popular en el Congreso": "#0BB2FF",
       "Grupo Parlamentario Plurinacional SUMAR": "#e51c55",
       "Grupo Parlamentario Junts per Catalunya": "#00C4B2"
@@ -603,12 +603,8 @@ json('./data/tab_a2/docacteco.json?' + randomPar, (err, declarations) => {
           if(missingProvinces.indexOf(d.province) == -1) { missingProvinces.push(d.province) }
         }
         if(d.CIRCUNSCRIPCION == "Valencia/València") { d.CIRCUNSCRIPCION = "Valencia"; }
-        /*
-        d.province = vuedata.provinces[d.province.trim()];
-        if(!d.province) {
-          console.log(d.province + " - " + d.CIRCUNSCRIPCION);
-        }
-        */
+        //Adjust group
+        d.GRUPOPARLAMENTARIO = d.GRUPOPARLAMENTARIO.replace("Grupo Parlamentario ", "GP ")
         
       });
       console.log(missingProvinces);
@@ -616,7 +612,7 @@ json('./data/tab_a2/docacteco.json?' + randomPar, (err, declarations) => {
       //Set dc main vars. The second crossfilter is used to handle the travels stacked bar chart.
       var ndx = crossfilter(diputados);
       var searchDimension = ndx.dimension(function (d) {
-          var entryString = d.full_name + ' ' + d.unique_id + ' ' + d.political_group + ' ' + d.political_group_IW + ' province:'+d.province;
+          var entryString = d.full_name + ' ' + d.unique_id + ' ' + d.GRUPOPARLAMENTARIO + ' province:'+d.province;
           return entryString.toLowerCase();
       });
 
@@ -668,7 +664,6 @@ json('./data/tab_a2/docacteco.json?' + randomPar, (err, declarations) => {
               if(d == 0 || !d) { return '#eee' }
               return chart.colors()(d);
             })
-            //.overlayGeoJson(prov, "province", function (d) { console.log(d); return d.properties.name; })
             //objects - spain-provinces
             .overlayGeoJson(jsonmap.features, 'province', function(d) {
               //console.log(d.properties.name);
@@ -676,7 +671,6 @@ json('./data/tab_a2/docacteco.json?' + randomPar, (err, declarations) => {
             })
             .title(function (d) {
               return d.key
-              //return  _.find(dpt, function (m) {return m.properties.code==d.key}).properties.nom + ': ' + d.value + ' parlementaires';
             })
             .on('renderlet', function(chart) {});
           chart.render();
@@ -726,8 +720,8 @@ json('./data/tab_a2/docacteco.json?' + randomPar, (err, declarations) => {
           .colorCalculator(function(d, i) {
             if(vuedata.colors.groups[d.key.trim()]) {
               return vuedata.colors.groups[d.key.trim()];
-            } else if(vuedata.colors.groups[d.key.replace('Grupo Parlamentario', 'GP.').trim()]) {
-              return vuedata.colors.groups[d.key.replace('Grupo Parlamentario', 'GP.').trim()]
+            } else if(vuedata.colors.groups[d.key.replace('Grupo Parlamentario', 'GP').trim()]) {
+              return vuedata.colors.groups[d.key.replace('Grupo Parlamentario', 'GP').trim()]
             }
             return vuedata.colors.default1;
           })

@@ -1,6 +1,5 @@
 <html lang="en">
 <head>
-    <?php include 'gtag.php' ?>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta http-equiv="X-UA-Compatible" content="ie=edge">
@@ -15,7 +14,7 @@
     <link href="https://fonts.googleapis.com/css?family=Montserrat:300,400,700" rel="stylesheet">
     <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
     <link href="https://fonts.googleapis.com/css?family=Quicksand:500" rel="stylesheet">
-    <link rel="stylesheet" href="static/tab_b.css?v=2">
+    <link rel="stylesheet" href="static/tab_b.css?v=7">
 </head>
 <body>
     <div id="app" class="tabB">   
@@ -26,10 +25,11 @@
           <div class="col-md-12">
             <div class="row">
               <!-- INFO -->
-              <div class="col-md-9 chart-col" v-if="showInfo">
+              <div class="col-md-10 chart-col" v-if="showInfo">
                 <div class="boxed-container description-container">
-                  <h1>INTEGRITY WATCH SPAIN – SENADO - DECLARACIONES DE BIENES Y RENTAS</h1>
-                  <p>Esta plataforma contiene una base de datos interactiva de uso fácil que ofrece la información contenida en las declaraciones de bienes y rentas de los Senadores y Senadoras de la Legislatura XIV, actualizada a fecha de 31 de marzo de 2023. Todas las personas que consulten la plataforma pueden clasificar, ordenar y filtrar a los parlamentarios del Congreso de los Diputados a través de los gráficos y la tabla general.</p>
+                  <h1><span class="iw-main-title">INTEGRITY WATCH SPAIN</span><br />SENADO - DECLARACIONES DE BIENES Y RENTAS</h1>
+                  <p>Esta plataforma contiene una base de datos interactiva de uso fácil que ofrece la información contenida en las declaraciones de bienes y rentas de las senadoras y senadores de la XIV Legislatura, actualizada a 31 de marzo de 2023, y de la XV Legislatura, actualizada a agosto de 2025.</p>
+                  <p>La plataforma permite a cualquier persona consultar, clasificar, ordenar y filtrar la información de las y los parlamentarios del Senado mediante gráficos interactivos y una tabla general.</p>
                   <p>Todos los datos reflejados en la plataforma fueron extraídos de los sitios web del Congreso de los Diputados y del Senado y fuentes oficiales. Respecto a las declaraciones de bienes y rentas del Senado la información se sustrajo a través de softwares extractivos y analizadores sintácticos (parsers), al encontrarse publicados en formatos PDF electrónico y no en formato abierto. Cualquier inexactitud o error en la información podría deberse a la información contenida en estas fuentes oficiales, como también, a alguna dificultad en el proceso de volcado de los datos.</p>
                   <p>Para más información haga click <a href="./about.php">aquí</a>.</p>
                   <i class="material-icons close-btn" @click="showInfo = false">close</i>
@@ -39,8 +39,9 @@
           </div>
           <!-- OLD/NEW SELECTOR -->
           <div class="col-md-12 chart-col mandate-select-container">
-            <a href="./senadores.php" class="link-button active">Declaraciones</a>
-            <a href="./senadores_old.php" class="link-button">Declaraciones (Old)</a>
+            <a href="./senadores.php" class="link-button active">Declaraciones XV legislatura 2026</a>
+            <a href="./senadores_2023.php" class="link-button">Declaraciones XIV legislatura 2023</a>
+            <a href="./senadores_2020.php" class="link-button">Declaraciones XIV legislatura 2020</a>
           </div>
           <!-- CHARTS FIRST ROW -->
           <div class="col-md-6 chart-col">
@@ -312,13 +313,15 @@
       <loader v-if="loader" :text="'Loading ...'" />
     </div>
 
+    <?php require 'consent_notice.php' ?>
+
     <script type="text/javascript" src="vendor/js/d3.v5.min.js"></script>
     <script type="text/javascript" src="vendor/js/d3.layout.cloud.js"></script>
     <script type="text/javascript" src="vendor/js/crossfilter.min.js"></script>
     <script type="text/javascript" src="vendor/js/dc.js"></script>
     <script type="text/javascript" src="vendor/js/dc.cloud.js"></script>
     <script type="text/javascript" src="vendor/js/topojson.v1.min.js"></script>
-    <script src="static/tab_b.js?v=2"></script>
+    <script src="static/tab_b.js?v=7"></script>
 
  
 </body>

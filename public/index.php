@@ -1,6 +1,5 @@
 <html lang="en">
 <head>
-    <?php include 'gtag.php' ?>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta http-equiv="X-UA-Compatible" content="ie=edge">
@@ -15,7 +14,7 @@
     <link href="https://fonts.googleapis.com/css?family=Montserrat:300,400,700" rel="stylesheet">
     <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
     <link href="https://fonts.googleapis.com/css?family=Quicksand:500" rel="stylesheet">
-    <link rel="stylesheet" href="static/tab_a.css?v=5">
+    <link rel="stylesheet" href="static/tab_a.css?v=10">
     <script>
       if (typeof Object.assign !== 'function') {
         // Must be writable: true, enumerable: false, configurable: true
@@ -59,14 +58,19 @@
               <!-- INFO -->
               <div class="col-md-9 chart-col" v-if="showInfo">
                 <div class="boxed-container description-container">
-                  <h1>INTEGRITY WATCH SPAIN – CONGRESO DE LOS DIPUTADOS - DECLARACIONES DE BIENES Y RENTAS</h1>
-                  <p>Esta plataforma contiene una base de datos interactiva de uso fácil que ofrece la información contenida en las declaraciones de bienes y rentas de los Diputados y Diputadas de la Legislatura XIV, actualizada a fecha de 31 de marzo de 2023. Todas las personas que consulten la plataforma pueden clasificar, ordenar y filtrar a las/os parlamentarios del Congreso de los Diputados a través de los gráficos y la tabla general.</p>
-                  <p>Todos los datos reflejados en la plataforma fueron extraídos de los sitios web del Congreso de los Diputados y Senado, y fuentes oficiales. Respecto a las declaraciones de bienes y rentas del Congreso de Diputados, cabe aclarar que el equipo de investigación de Integrity Watch España trasladó de manera manual toda la información contenida en estas declaraciones (al encontrarse en formato de documento portátil (PDF) escaneado) por lo que puede contener algún error fruto de la transcripción manual y del volcado de los datos.</p>
+                  <h1><span class="iw-main-title">INTEGRITY WATCH SPAIN</span><br />CONGRESO DE LOS DIPUTADOS - DECLARACIONES DE BIENES Y RENTAS</h1>
+                  <p>Esta plataforma contiene una base de datos interactiva de uso fácil que ofrece la información contenida en las declaraciones de bienes y rentas de los Diputados y Diputadas de la legislación XV, actualizada a 30 de septiembre de 2026. Todas las personas que consulten la plataforma pueden clasificar, ordenar y filtrar a las/os parlamentarios del Congreso de los Diputados a través de los gráficos y la tabla general.</p>
+                  <p>Todos los datos reflejados en la plataforma fueron extraídos de los sitios web del Congreso de los Diputados y Senado, y fuentes oficiales. Respecto a las declaraciones de bienes y rentas del Congreso de Diputados, cabe aclarar que el equipo de investigación Integrity Watch España trasladó de manera manual toda la información contenida en estas declaraciones (al encontrarse en formato de documento portátil (PDF) escaneado) por lo que puede contener algún error fruto de la transcripción manual y del volcado de datos.</p>
                   <p>Para más información haga click <a href="./about.php">aquí</a>.</p>
                   <i class="material-icons close-btn" @click="showInfo = false">close</i>
                 </div>
               </div>
             </div>
+          </div>
+          <!-- OLD/NEW SELECTOR -->
+          <div class="col-md-12 chart-col mandate-select-container">
+            <a href="./index.php" class="link-button active">Declaraciones XV legislatura</a>
+            <a href="./index_old.php" class="link-button">Declaraciones XIV legislatura</a>
           </div>
           <!-- CHARTS FIRST ROW -->
           <div class="col-md-6 chart-col">
@@ -141,6 +145,14 @@
               <div class="chart-inner" id="depositos_chart"></div>
             </div>
           </div>
+
+          <!-- DISCLAIMER -->
+          <div class="col-12 chart-col">
+            <div class="boxed-container chart-container disclaimer-box">
+              <div class="disclaimer-box-title">Aviso sobre el formato de publicación de las declaraciones de bienes y rentas de diputados y diputadas</div>
+              <div class="disclaimer-box-text">A 30 de septiembre de 2026, última fecha para la que esta plataforma dispone de información, no consta que las declaraciones de bienes y rentas de diputados y diputadas se hayan presentado en formatos abiertos y reutilizables. Aún cuando el I Plan de Parlamento Abierto del Congreso de los Diputados (2025-2027) ha incorporado expresamente el compromiso de publicar dichas declaraciones en formatos abiertos, la información disponible se sigue publicando exclusivamente en formato PDF escaneado, lo que impide el tratamiento, accesibilidad y reutilización automatizada de los datos.</div>
+            </div>
+          </div>
           
           <!-- TABLE -->
           <div class="col-12 chart-col">
@@ -157,7 +169,8 @@
                       <th class="header">Bienes inmuebles</th>
                       <th class="header">Valor de los depósitos (€)</th>
                       <th class="header">Otros bienes de tipo financiero</th>
-                      <th class="header">¿Actualizada?</th>
+                      <th class="header">Presentación de la declaración antes de la toma de posesión</th>
+                      <th class="header">Notas</th>
                     </tr>
                   </thead>
                 </table>
@@ -165,7 +178,7 @@
             </div>
           </div>
 
-          <div class="last-update">Última actualización: 31/03/2023</div>
+          <div class="last-update">Última actualización: /</div>
 
         </div>
       </div>
@@ -185,6 +198,9 @@
             <div class="modal-body">
               <div class="container">
                 <div class="row">
+                  <div class="col-md-12">
+                    <div class="diputado-notes" v-if="selectedElement.notes && selectedElement.notes.length > 0">{{ selectedElement.notes }}</div>
+                  </div>
                   <div class="col-md-8">
                     <div class="details-line" v-if="selectedElDecDataToDisplay"><span class="details-line-title">Circunscripción:</span> {{ selectedElDecDataToDisplay.electoral_district }}</div>
                     <div class="details-line" v-if="selectedElement.congress_page && selectedElement.congress_page !== '#N/A'"><a :href="selectedElement.congress_page" target="_blank"><span class="details-line-title">Biografía</span></a></div>
@@ -343,13 +359,15 @@
       <loader v-if="loader" :text="'Loading ...'" />
     </div>
 
+    <?php require 'consent_notice.php' ?>
+
     <script type="text/javascript" src="vendor/js/d3.v5.min.js"></script>
     <script type="text/javascript" src="vendor/js/d3.layout.cloud.js"></script>
     <script type="text/javascript" src="vendor/js/crossfilter.min.js"></script>
     <script type="text/javascript" src="vendor/js/dc.js"></script>
     <script type="text/javascript" src="vendor/js/dc.cloud.js"></script>
     <script type="text/javascript" src="vendor/js/topojson.v1.min.js"></script>
-    <script src="static/tab_a.js?v=5"></script>
+    <script src="static/tab_a.js?v=10"></script>
 
  
 </body>

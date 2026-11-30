@@ -155,7 +155,7 @@ var vuedata = {
     "Zaragoza": "Aragón",
     "Parlamento de Galicia": "Galicia",
     "Mallorca": "Islas Baleares",
-    "Lanzarote": "",
+    "Lanzarote": "Lanzarote",
     "Asamblea Regional de Murcia": "Región de Murcia",
     "Huesca": "Aragón",
     "El Hierro": "El Hierro",
@@ -170,7 +170,32 @@ var vuedata = {
     "GP. NACIONALISTA EN EL SEANDO JUNTS PER CATALUNYA-COALICIÓN CANARIA / PARTIDO NACIONALISTA CANARIO": "GPN",
     "GP. NACIONALISTA EN EL SENADO JUNTS PER CATALUNYA-COALICIÓN CANARIA / PARTIDO NACIONALISTA CANARIO": "GPN",
     "GP. SOCIALISTA": "GPS",
-    "GP. VASCO": "GPV"
+    "GP. VASCO": "GPV",
+    "GP Izquierda Confederal": "GPIC",
+    "GP Popular": "GPP",
+    "GP Ciudadanos": "GPCs",
+    "GP Esquerra Republicana-Euskal Herria Bildu": "GPERB",
+    "GP Mixto": "GPMX",
+    "GP Nacionalista Junts Per Catalunya-Coalición Canaria / Partido Nacionalista Canario": "GPN",
+    "GP Socialista": "GPS",
+    "GP Vasco": "GPV"
+  },
+  groupsNames: {
+    "GP. ESQUERRA REPUBLICANA-EUSKAL HERRIA BILDU":"GP Esquerra Republicana-Euskal Herria Bildu",
+    "GP. MIXTO":"GP Mixto",
+    "GP. POPULAR":"GP Popular",
+    "GP. POPULAR EN EL SENADO":"GP Popular",
+    "GP. SOCIALISTA":"GP Socialista",
+    "GP. VASCO":"GP Vasco",
+    "GP. VASCO EN EL SENADO (EAJ-PNV)":"GP Vasco (EAJ-PNV)",
+    "GP. IZQUIERDA CONFEDERAL":"GP Izquierda Confederal",
+    "GP. CIUDADANOS":"GP Ciudadanos",
+    "GP. NACIONALISTA EN EL SENADO JUNTS PER CATALUNYA-COALICIÓN CANARIA / PARTIDO NACIONALISTA CANARIO":"GP Nacionalista Junts Per Catalunya-Coalición Canaria / Partido Nacionalista Canario",
+    "GP. NACIONALISTA EN EL SENADO JUNTS PER CATALUNYA-COALICIÓN CANARIA/PARTIDO NACIONALISTA CANARIO":"GP Nacionalista Junts Per Catalunya-Coalición Canaria / Partido Nacionalista Canario",
+    "GP. DEMOCRÁTICO (CIUDADANOS, AGRUPACIÓN DE ELECTORES": "GP Democrático (Ciudadanos, Agrupación de Electores «Teruel Existe» y Partido Regionalista de Cantabria)",
+    "GP. IZQUIERDAS POR LA INDEPENDENCIA (ESQUERRA REPUBLICANA-EUSKAL HERRIA BILDU)": "GP Izquierdas Por La Independencia",
+    "GP. PLURAL EN EL SENADO JUNTS PER CATALUNYA-COALICIÓN CANARIA-AGRUPACIÓN HERREÑA INDEPENDIENTE-BLOQUE NACIONALISTA GALEGO": "GP Plural En El Senado Junts Per Catalunya-Coalición Canaria-Agrupación Herreña Independiente-Bloque Nacionalista Galego",
+    "GP. IZQUIERDA CONFEDERAL (MÁS MADRID, EIVISSA I FORMENTERA AL SENAT, COMPROMÍS, AGRUPACIÓN SOCIALISTA GOMERA Y GEROA BAI)": "GP Izquierda Confederal (Más Madrid, Eivissa i Formentera al Senat, Compromís, Agrupación Socialista Gomera y Geroa Bai)"
   },
   colors: {
     generic: ["#3b95d0", "#4081ae", "#406a95", "#395a75" ],
@@ -230,10 +255,26 @@ var vuedata = {
       "GP. NACIONALISTA EN EL SENADO JUNTS PER CATALUNYA-COALICIÓN CANARIA / PARTIDO NACIONALISTA CANARIO":"#FF2EEE",
       "GP. NACIONALISTA EN EL SENADO JUNTS PER CATALUNYA-COALICIÓN CANARIA/PARTIDO NACIONALISTA CANARIO":"#FF2EEE",
       "GP. DEMOCRÁTICO (CIUDADANOS, AGRUPACIÓN DE ELECTORES": "#C2CE0C",
+      "GP. IZQUIERDAS POR LA INDEPENDENCIA (ESQUERRA REPUBLICANA-EUSKAL HERRIA BILDU)": "#FFB232",
+      "GP. PLURAL EN EL SENADO JUNTS PER CATALUNYA-COALICIÓN CANARIA-AGRUPACIÓN HERREÑA INDEPENDIENTE-BLOQUE NACIONALISTA GALEGO": "#00AA8C",
+      "GP. IZQUIERDA CONFEDERAL (MÁS MADRID, EIVISSA I FORMENTERA AL SENAT, COMPROMÍS, AGRUPACIÓN SOCIALISTA GOMERA Y GEROA BAI)": "#794877",
       "":"#bbb",
-      "N/A":"#bbb"
+      "N/A":"#bbb",
+      "GP Esquerra Republicana-Euskal Herria Bildu": "#FFDC67",
+      "GP Mixto": "#797979",
+      "GP Popular": "#0BB2FF",
+      "GP Socialista": "#E2001A",
+      "GP Vasco": "#19AA63",
+      "GP Vasco (EAJ-PNV)": "#19AA63",
+      "GP Izquierda Confederal": "#794877",
+      "GP Ciudadanos": "#606060",
+      "GP Nacionalista Junts Per Catalunya-Coalición Canaria / Partido Nacionalista Canario": "#FF2EEE",
+      "GP Democrático (Ciudadanos, Agrupación de Electores «Teruel Existe» y Partido Regionalista de Cantabria)": "#C2CE0C",
+      "GP Izquierdas Por La Independencia": "#FFB232",
+      "GP Plural En El Senado Junts Per Catalunya-Coalición Canaria-Agrupación Herreña Independiente-Bloque Nacionalista Galego": "#00AA8C",
+      "GP Izquierda Confederal (Más Madrid, Eivissa i Formentera al Senat, Compromís, Agrupación Socialista Gomera y Geroa Bai)": "#794877"
     }
-  }
+  },
 }
 
 //Set vue components and Vue app
@@ -247,12 +288,12 @@ new Vue({
   methods: {
     //Share
     downloadDataset: function () {
-      window.open('./data/tab_b/senators.json');
+      window.open(vuedata.mainDatasetUrl);
     },
     share: function (platform) {
       if(platform == 'twitter'){
         var thisPage = window.location.href.split('?')[0];
-        var shareText = 'Te invitamos a conocer la nueva plataforma donde podrás encontrar todos los datos declarados por los Diputados y Senadores de la Legislatura XIV en una única base de datos interactiva gracias a #IntegrityWatchEspaña ' + thisPage;
+        var shareText = 'Te invitamos a conocer la nueva plataforma donde podrás encontrar todos los datos declarados por los Diputados y Senadores de la Legislatura XV en una única base de datos interactiva gracias a #IntegrityWatchEspaña ' + thisPage;
         var shareURL = 'https://twitter.com/intent/tweet?text=' + encodeURIComponent(shareText);
         window.open(shareURL, '_blank');
         return;
@@ -451,54 +492,24 @@ jQuery.extend( jQuery.fn.dataTableExt.oSort, {
       return ((a < b) ? 1 : ((a > b) ? -1 : 0));
   }
 });
-
-/*
-function cleanCurrency(valString) {
-    //Clean end of string from € .-
-    valString = valString.replace("€","").replace(".-","").trim();
-    //If the value has slashes in it, split the values and add them
-    if(valString.indexOf("/") > -1) {
-      console.log(valString);
-      var splitVals = valString.split("/");
-      var summedVals = 0;
-      _.each(splitVals, function(x) {
-        summedVals += parseFloat(x);
-      });
-    }
-
-    //Remove special chars and then if there was a dot or comma before the last 2 digits, add dot for decimals
-    var result = valString.replace(/[^0-9]/g, '');
-    if (/[',\.]\d{2}$/.test(valString)) {
-        result = result.replace(/(\d{2})$/, '.$1');
-    }
-    if(isNaN(parseFloat(result))) {
-      console.log(result);
-    }
-    return parseFloat(result);
-}
-function calcIncomeTot(el, type) {
-  var tot = 0;
-  _.each(el, function (d) {
-    var thisAmt = null;
-    if(type == 'income') {
-      thisAmt = cleanCurrency(d.euros);
-    }
-    if(type == 'deposits') {
-      thisAmt = cleanCurrency(d.saldo);
-    }
-    if(type == 'debt') {
-      thisAmt = cleanCurrency(d.saldo_pendiente);
-    }
-    if(type == 'financial') {
-      thisAmt = cleanCurrency(d.valor);
-    }
-    if(thisAmt && !isNaN(thisAmt)) {
-      tot += thisAmt;
-    }
-  });
-  return tot.toFixed(2);
-}
-*/
+jQuery.extend( jQuery.fn.dataTableExt.oSort, {
+  "alphabet-accent-pre": function (name) {
+    name = name.toLowerCase().replace(/[àáâãäå]/g,"a")
+    .replace(/[èé]/g,"e")
+    .replace(/[ó]/g,"o")
+    .replace(/[ìí]/g,"i")
+    .replace(/[ñ]/g,"n")
+    .replace(/[ç]/g,"c")
+    .replace(/[ü]/g,"u");
+    return name;
+  },
+  "alphabet-accent-asc": function ( a, b ) {
+      return ((a < b) ? -1 : ((a > b) ? 1 : 0));
+  },
+  "alphabet-accent-desc": function ( a, b ) {
+      return ((a < b) ? 1 : ((a > b) ? -1 : 0));
+  }
+});
 
 function calcIncomeRange(amt, type) {
   var range = "Sin rentas";
@@ -631,10 +642,11 @@ for ( var i = 0; i < 5; i++ ) {
   randomPar += randomCharacters.charAt(Math.floor(Math.random() * randomCharacters.length));
 }
 //Load data and generate charts
-json('./data/tab_b/new/senators.json?' + randomPar, (err, senators) => {
-  csv('./data/tab_b/new/senators_list.csv?' + randomPar, (err, senatorsList) => {
-    csv('./data/tab_b/new/clean_values.csv?' + randomPar, (err, amountsData) => {
-      json('./data/tab_b/new/senators_photos.json?' + randomPar, (err, photosData) => {
+vuedata.mainDatasetUrl = './data/tab_b/2026/senators.json';
+json('./data/tab_b/2026/senators.json?' + randomPar, (err, senators) => {
+  csv('./data/tab_b/2026/senators_list.csv?' + randomPar, (err, senatorsList) => {
+    csv('./data/tab_b/2026/clean_values.csv?' + randomPar, (err, amountsData) => {
+      json('./data/tab_b/2026/senators_photos.json?' + randomPar, (err, photosData) => {
         //Loop through data to aply fixes and calculations
         var totIncome = 0;
         var declarations = {};
@@ -649,7 +661,6 @@ json('./data/tab_b/new/senators.json?' + randomPar, (err, senators) => {
           //Name fixes for matching with declarations data
           if(d.Name == 'PAU FURRIOL FORNELLS') { d.Name = 'PAU FURRIOL I FORNELLS'; }
           if(d.Name == 'KOLDO MARTÍNEZ URIONABARRENETXEA') { d.Name = 'JOSEBA KOLDOBIKA MARTÍNEZ URIONABARRENETXEA'; }
-          if(d.Name == 'ANTONIO POVEDA ZAPATA') { d.Name = 'ANTONI POVEDA ZAPATA'; }
           //Gender
           if(d.Gender == 'M') {
             d.Gender = 'F';
@@ -662,6 +673,9 @@ json('./data/tab_b/new/senators.json?' + randomPar, (err, senators) => {
           d.Group = d.Group.replace('GRUPO PARLAMENTARIO', 'GP.');
           if(d.Group.indexOf('DE IZQUIERDA CONFEDERAL') > -1) {
             d.Group = 'GP. IZQUIERDA CONFEDERAL';
+          }
+          if(vuedata.groupsNames[d.Group]) {
+            d.Group = vuedata.groupsNames[d.Group];
           }
           //Get declaration (Also try removing second first name)
           d.declaration = {};
@@ -708,7 +722,7 @@ json('./data/tab_b/new/senators.json?' + randomPar, (err, senators) => {
           d.depositsTot = 0;
           d.debtTot = 0;
           _.each(d.fixedRentas, function (a) {
-            if(a.value && a.value !== '') {
+            if(a.value && a.value !== '' && !isNaN(a.value)) {
               d.incomeTot += parseFloat(a.value);
             }
           });
@@ -1211,8 +1225,9 @@ json('./data/tab_b/new/senators.json?' + randomPar, (err, senators) => {
                 "orderable": true,
                 "targets": 1,
                 "defaultContent":"N/D",
+                "type": "alphabet-accent",
                 "data": function(d) {
-                  return d.Name;
+                  return d.NameComma;
                 }
               },
               {
@@ -1338,7 +1353,7 @@ json('./data/tab_b/new/senators.json?' + randomPar, (err, senators) => {
         $('#canaries').click(function () {
           $('.map-buttons button').removeClass('active');
           $(this).addClass('active');
-          var cProvinces = ['gran canaria','la palma','parlamento de canarias','tenerife','fuerteventura', 'el hierro', 'la gomera'];
+          var cProvinces = ['gran canaria','la palma','parlamento de canarias','tenerife','fuerteventura', 'el hierro', 'la gomera', 'lanzarote'];
           searchDimension.filter(function (d) { 
             var match = false;
             _.each(cProvinces, function (i) {
@@ -1492,5 +1507,5 @@ json('./data/tab_b/new/senators.json?' + randomPar, (err, senators) => {
         };
       });
     });
-    });
+  });
 });

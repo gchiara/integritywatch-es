@@ -57,6 +57,7 @@
         </div>
       </div>
     </div>
+    <?php require 'consent_notice.php' ?>
     <script src="static/about.js"></script>
 </body>
 </html>

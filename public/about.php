@@ -14,7 +14,7 @@
     <link href="https://fonts.googleapis.com/css?family=Montserrat:300,400,700" rel="stylesheet">
     <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
     <link href="https://fonts.googleapis.com/css?family=Quicksand:500" rel="stylesheet">
-    <link rel="stylesheet" href="static/about.css">
+    <link rel="stylesheet" href="static/about.css?v=1">
 </head>
 <body>
     <?php include 'header.php' ?>
@@ -32,7 +32,7 @@
             <div id="collapse1" class="panel-collapse in">
               <div class="panel-body">
                 <p><strong>Integrity Watch España</strong> ha sido creada en el marco del proyecto europeo “Integrity Watch: online tools for the fight against political corruption in Europe”, el cual tuvo como objetivo fortalecer la integridad y transparencia del Congreso de los Diputados y del Senado. A través de esta plataforma, se busca que los datos públicos que a menudo se encuentran dispersos y son de difícil acceso, se recojan, armonicen y pongan a disposición de la ciudadanía a través de una plataforma que funciona como una base de datos online que permite identificar, clasificar, visualizar y filtrar información de interés público.</p>
-                <p>Esta plataforma contiene actualmente las <strong>Declaraciones de Bienes y Rentas</strong> de los 350 Diputados del Congreso y 264 Senadores de la Legislatura XIV, las cuales fueron actualizadas a fecha 31 de marzo de 2023, en el marco del proyecto europeo “Integrity Watch 3.0.: Generating value from data to manage risks and detect corruption in Europe”, e incorpora también las <strong>Declaraciones de intereses económicos.</strong></p>
+                <p>Esta plataforma integra información sobre las Licitaciones Públicas publicadas en la Plataforma de Contratación del Sector Público, junto con datos abiertos oficiales del Gobierno. Esta iniciativa se enmarca en el proyecto europeo “Integrity Watch 3.0.: Generating value from data to manage risks and detect corruption in Europe”.</p>
                 <div class="about-eu-funding">
                   <img class="logo" src="./images/flag_yellow_low.jpg" />
                   <p style="font-family: Arial">This online platform was funded by the European Union’s Internal Security Fund – Police</p>
@@ -151,6 +151,7 @@
         </div>
       </div>
     </div>
-    <script src="static/about.js"></script>
+    <?php require 'consent_notice.php' ?>
+    <script src="static/about.js?v=1"></script>
 </body>
 </html>

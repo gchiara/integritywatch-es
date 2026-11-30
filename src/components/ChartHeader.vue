@@ -28,6 +28,8 @@ $color_TI_darker: darken( $color_TI, 20% );
   padding: 10px 5px;
   margin: 0;
   background: #fafafa;
+  position: relative;
+  z-index: 2;
   .chart-title {
     font-size: 16px;
     text-align: left;
