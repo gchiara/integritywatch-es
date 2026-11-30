@@ -162,7 +162,7 @@
                       <th class="header">Bienes inmuebles</th>
                       <th class="header">Valor de los depósitos (€)</th>
                       <th class="header">Otros bienes de tipo financiero</th>
-                      <th class="header">¿Actualizada?</th>
+                      <th class="header">Presentación de la declaración antes de la toma de posesión</th>
                     </tr>
                   </thead>
                 </table>

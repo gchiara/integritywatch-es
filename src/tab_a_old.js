@@ -254,6 +254,7 @@ var vuedata = {
       "GP Vasco (EAJ-PNV)":"#ddd",
       "GP Euskal Herria Bildu":"#96F350",
       "GP Popular en el congreso":"#0BB2FF",
+      "GP Popular":"#0BB2FF",
       "GP Plural":"#0DDF81",
       "GP Ciudadanos":"#008000",
       "GP Confederal De Unidas Podemos-En Comú Podem-Galicia En Común":"#672F6C",
@@ -684,6 +685,9 @@ csv('./data/tab_a/old/d_declarations.csv?' + randomPar, (err, declarationsTable)
           }
           //Group adjustment
           d.political_group_IW = d.political_group_IW.replace('GP. ', 'GP ');
+          if(d.political_group_IW  == "GP Popular en el congreso") {
+            d.political_group_IW = "GP Popular";
+          }
           //Get photo
           d.photoInfo = _.find(photosData, function(a){ return a.name.trim() == d.full_name.trim()});
           //Get province

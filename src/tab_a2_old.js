@@ -251,7 +251,7 @@ var vuedata = {
       "GP VOX":"#63BE21",
       "GP Vasco (EAJ-PNV)":"#ddd",
       "GP Euskal Herria Bildu":"#96F350",
-      "GP Popular en el congreso":"#0BB2FF",
+      "GP Popular":"#0BB2FF",
       "GP Plural":"#0DDF81",
       "GP Ciudadanos":"#008000",
       "GP Confederal De Unidas Podemos-En Comú Podem-Galicia En Común":"#672F6C",
@@ -605,6 +605,9 @@ json('./data/tab_a2/docacteco_old.json?' + randomPar, (err, declarations) => {
         if(d.CIRCUNSCRIPCION == "Valencia/València") { d.CIRCUNSCRIPCION = "Valencia"; }
         //Adjust group
         d.GRUPOPARLAMENTARIO = d.GRUPOPARLAMENTARIO.replace("Grupo Parlamentario ", "GP ")
+        if(d.GRUPOPARLAMENTARIO == "GP Popular en el Congreso") {
+          d.GRUPOPARLAMENTARIO = "GP Popular";
+        }
         
       });
       console.log(missingProvinces);
