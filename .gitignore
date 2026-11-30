@@ -2,6 +2,7 @@ node_modules/
 dist/
 public/fonts/
 public/analytics-config.js
+public/data/procurement/tenders_single_jsons/*
 npm-debug.log
 yarn-error.log
 .cache/

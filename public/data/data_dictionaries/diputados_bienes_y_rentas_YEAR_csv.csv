@@ -1,0 +1,32 @@
+parameter_name,parameter_type,description,notes_limitations,source
+category_declaration,Text,"Categoría principal de la información declarada (por ejemplo, rentas, bienes inmuebles, depósitos o deudas).",Los valores corresponden a las categorías utilizadas en la Declaración de Bienes y Rentas y pueden variar entre declaraciones.,Declaración de Bienes y Rentas.
+comments,Text,Observaciones o comentarios adicionales incluidos en la declaración.,Este campo puede estar vacío o contener texto libre proporcionado por el declarante.,Declaración de Bienes y Rentas.
+debt_amount,Numeric,Importe total de la deuda declarada.,El valor corresponde al importe declarado y puede expresarse en distintos formatos según la declaración original.,Declaración de Bienes y Rentas.
+debt_amount_remain,Numeric,Importe pendiente de la deuda en el momento de la declaración.,Solo se informa cuando el saldo pendiente está disponible en la declaración.,Declaración de Bienes y Rentas.
+debt_date,Numeric,Año o fecha asociada a la deuda declarada.,El formato puede variar según la información publicada en la declaración original.,Declaración de Bienes y Rentas.
+debt_institution,Text,Entidad financiera o acreedor asociado a la deuda declarada.,Se muestra tal y como aparece en la declaración oficial.,Declaración de Bienes y Rentas.
+debt_other,Text,Información adicional sobre deudas u obligaciones económicas declaradas.,Puede contener texto libre y no seguir un formato homogéneo.,Declaración de Bienes y Rentas.
+deposits_description,Text,Descripción de los depósitos o cuentas declaradas.,La información depende del nivel de detalle proporcionado por el declarante.,Declaración de Bienes y Rentas.
+deposits_value,Numeric,Valor total de los depósitos declarados.,Corresponde al importe declarado en la declaración oficial.,Declaración de Bienes y Rentas.
+deposits_value_clean,Numeric,Valor normalizado de los depósitos para facilitar su análisis.,Es un campo procesado para estandarizar el formato numérico respecto al valor original declarado.,Declaración de Bienes y Rentas.
+electoral_district,Text,Circunscripción electoral del diputado.,Corresponde a la circunscripción vigente en la legislatura correspondiente.,Declaración de Bienes y Rentas.
+full_name,Text,Nombre completo del diputado que presenta la declaración.,Se presenta tal y como figura en la declaración oficial.,Declaración de Bienes y Rentas.
+income_category,Text,Categoría del ingreso declarado.,Las categorías corresponden a la clasificación utilizada en la declaración oficial.,Declaración de Bienes y Rentas.
+income_description,Text,Descripción del origen o concepto del ingreso declarado.,El nivel de detalle depende de la información proporcionada por el declarante.,Declaración de Bienes y Rentas.
+income_value,Numeric,Importe del ingreso declarado. ,Corresponde al valor publicado en la declaración oficial.,Declaración de Bienes y Rentas.
+income_value_clean,Numeric,Importe del ingreso en formato numérico normalizado.,Campo procesado para facilitar cálculos y comparaciones entre registros.,Declaración de Bienes y Rentas.
+other_financial_category,Text,Categoría de activos financieros declarados.,Las categorías siguen la estructura de la Declaración de Bienes y Rentas.,Declaración de Bienes y Rentas.
+other_financial_clean,Numeric,Valor normalizado de los activos financieros declarados.,Campo procesado para estandarizar el formato numérico del valor declarado.,Declaración de Bienes y Rentas.
+other_financial_description,Text,Descripción de los activos financieros o participaciones declaradas.,Puede incluir texto libre con distinto nivel de detalle según la declaración.,Declaración de Bienes y Rentas.
+other_financial_euros,Numeric,Valor en euros de los activos financieros declarados.,Corresponde al importe declarado o convertido a un formato numérico homogéneo.,Declaración de Bienes y Rentas.
+other_nocat_description,Text,Descripción de otros bienes o activos no clasificados en categorías específicas.,Incluye únicamente la información declarada por el diputado.,Declaración de Bienes y Rentas.
+other_nocat_value,Numeric,Valor de otros bienes o activos no clasificados.,Solo se informa cuando existe un importe asociado en la declaración.,Declaración de Bienes y Rentas.
+property_category,Text,Categoría del bien inmueble declarado.,Las categorías corresponden a la clasificación utilizada en la declaración oficial.,Declaración de Bienes y Rentas.
+property_date,Numeric,Año de adquisición o referencia temporal del bien inmueble.,El significado exacto depende de la información publicada en la declaración.,Declaración de Bienes y Rentas.
+property_description,Text,Descripción del bien inmueble declarado.,Se reproduce tal y como figura en la declaración oficial.,Declaración de Bienes y Rentas.
+property_legal,Text,Régimen jurídico o forma de adquisición del bien inmueble.,Se muestra conforme a la terminología utilizada en la declaración.,Declaración de Bienes y Rentas.
+property_location,Text,Localización del bien inmueble declarado.,El nivel de detalle depende de la información publicada en la declaración oficial.,Declaración de Bienes y Rentas.
+taxes_value,Numeric,Importe de los impuestos declarados.,Corresponde al valor informado en la declaración oficial,Declaración de Bienes y Rentas.
+unique_id,Text,Identificador único utilizado por Integrity Watch para relacionar registros del mismo diputado entre diferentes conjuntos de datos.,,Declaración de Bienes y Rentas.
+vehicles_date,Date,Año o fecha de adquisición o matriculación del vehículo declarado.,El significado exacto depende de la información consignada en la declaración.,Declaración de Bienes y Rentas.
+vehicles_description,Text,Descripción del vehículo declarado.,Se reproduce tal y como figura en la declaración oficial y puede contener texto libre.,Declaración de Bienes y Rentas.

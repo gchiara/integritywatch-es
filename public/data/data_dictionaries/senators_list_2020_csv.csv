@@ -1,0 +1,5 @@
+parameter_name,parameter_type,description,notes_limitations,source
+Gender,Text,Género del Senador o Senadora ,Corresponde a la información publicada oficialmente.,Senado de España. senado.es/web/composicionorganizacion/senadores/composicionsenado/index.html
+Group,Text,Nombre completo del grupo parlamentario al que pertenece el senador.,Corresponde al grupo parlamentario registrado para la legislatura indicada y puede cambiar durante el mandato.,Senado de España. senado.es/web/composicionorganizacion/senadores/composicionsenado/index.html
+Link,Text,Enlace a la ficha oficial del senador en el sitio web del Senado.,La URL puede cambiar si el Senado modifica la estructura de su sitio web o el identificador del senador.,Senado de España. senado.es/web/composicionorganizacion/senadores/composicionsenado/index.html
+Name,Text,Nombre completo del senador.,Se presenta tal y como figura en los registros oficiales del Senado.,Senado de España. senado.es/web/composicionorganizacion/senadores/composicionsenado/index.html

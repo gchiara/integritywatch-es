@@ -1,0 +1,298 @@
+dataset_file_name,dataset_title,source,description,related_legislation,geographical_scope,period_covered,update_frequency,notes_limitations,download_link,dataset_id
+diputados_bienes_y_rentas_2023.csv,CONGRESO DE LOS DIPUTADOS – DECLARACIONES DE BIENES Y RENTAS – XIV Legislatura,Congreso de los Diputados – Organización de la Cámara – Búsqueda de diputados y declaraciones oficiales. https://www.congreso.es/es/busqueda-de-diputados,"El conjunto de datos recopila la información pública contenida en las declaraciones de bienes patrimoniales y rentas presentadas por los diputados y diputadas durante la XIV Legislatura. Incluye información sobre patrimonio, bienes inmuebles, activos financieros, participaciones societarias, vehículos, préstamos, rentas, actividades compatibles y fechas de presentación de las declaraciones.","La publicación y recopilación de esta información se fundamenta principalmente en las siguientes disposiciones: 
+
+Constitución Española de 1978  
+
+Artículo 71 y principios generales de responsabilidad y funcionamiento parlamentario.  
+
+Reglamento del Congreso de los Diputados  
+
+Regula las obligaciones de los diputados relativas a incompatibilidades y declaraciones de actividades y bienes.  
+
+Ley Orgánica 5/1985, de Régimen Electoral General (LOREG)  
+
+Contiene disposiciones vinculadas al estatuto de los representantes públicos y régimen de incompatibilidades.  
+
+Ley 19/2013, de transparencia, acceso a la información pública y buen gobierno  
+
+Establece obligaciones generales de publicidad activa para las instituciones públicas. ",Nacional (España) ,2019 - 2023 (XIV Legislatura) ,No se actualiza (histórica),"Los datos dependen de las declaraciones realizadas por cada diputado/a y de las actualizaciones efectuadas durante la legislatura.  
+
+Puede existir heterogeneidad en el nivel de detalle o en el formato de determinadas declaraciones.  
+
+Algunas variables pueden contener valores incompletos, no declarados o categorizados de forma distinta según el formulario presentado.  
+
+Los datos cambian con el inicio de nuevas legislaturas o con modificaciones en la composición del Congreso.  ",https://www.integritywatch.es/data/downloadable/diputados_bienes_y_rentas_2023.csv,diputados_bienes_y_rentas_YEAR_csv
+diputados_bienes_y_rentas_2026.csv,"CONGRESO DE LOS DIPUTADOS - DECLARACIONES DE BIENES Y RENTAS  - legislatura XV, actualizada a fecha de 30 de septiembre de 2026 ","Congreso de los Diputados - Organización de la Camara - Búsqueda de diputados y declaraciones oficiales. 
+ 
+https://www.congreso.es/es/busqueda-de-diputados  ","El conjunto de datos recopila la información pública contenida en las declaraciones de bienes patrimoniales y rentas presentadas por los diputados y diputadas del Congreso de los Diputados durante la XV Legislatura. 
+
+ 
+
+La información permite conocer, de manera estandarizada, determinados aspectos de la situación patrimonial, económica y de actividades de los representantes electos, con el objetivo de reforzar la transparencia y la rendición de cuentas públicas. 
+
+ 
+
+Entre los elementos que pueden encontrarse en las declaraciones se incluyen, entre otros: 
+
+- Bienes inmuebles y porcentaje de titularidad.  
+
+- Depósitos bancarios, cuentas corrientes y otros activos financieros.  
+
+- Participaciones societarias, acciones y fondos de inversión.  
+
+- Vehículos y otros bienes patrimoniales relevantes.  
+
+- Créditos, préstamos e hipotecas pendientes.  
+
+- Rentas y percepciones económicas declaradas.  
+
+- Actividades profesionales o económicas compatibles con el cargo parlamentario.  
+
+- Información relativa a indemnizaciones, dietas u otras percepciones institucionales cuando corresponda.  
+
+- Fecha de presentación o actualización de la declaración.  
+
+Las declaraciones son presentadas individualmente por cada diputado/a y publicadas por el Congreso conforme a la normativa de transparencia y régimen parlamentario aplicable. 
+
+ ","La publicación y recopilación de esta información se fundamenta principalmente en las siguientes disposiciones: 
+
+Constitución Española de 1978  
+
+Artículo 71 y principios generales de responsabilidad y funcionamiento parlamentario.  
+
+Reglamento del Congreso de los Diputados  
+
+Regula las obligaciones de los diputados relativas a incompatibilidades y declaraciones de actividades y bienes.  
+
+Ley Orgánica 5/1985, de Régimen Electoral General (LOREG)  
+
+Contiene disposiciones vinculadas al estatuto de los representantes públicos y régimen de incompatibilidades.  
+
+Ley 19/2013, de transparencia, acceso a la información pública y buen gobierno  
+
+Establece obligaciones generales de publicidad activa para las instituciones públicas. ",Nacional (España) ,2023 – actualidad (XV Legislatura) ,Según disponibilidad de nuevas publicaciones oficiales,"Los datos dependen de las declaraciones realizadas por cada diputado/a y de las actualizaciones efectuadas durante la legislatura.  
+
+Puede existir heterogeneidad en el nivel de detalle o en el formato de determinadas declaraciones.  
+
+Algunas variables pueden contener valores incompletos, no declarados o categorizados de forma distinta según el formulario presentado.  
+
+Los datos cambian con el inicio de nuevas legislaturas o con modificaciones en la composición del Congreso.  ",https://www.integritywatch.es/data/downloadable/diputados_bienes_y_rentas_2026.csv,diputados_bienes_y_rentas_YEAR_csv
+diputados_list_2023.csv,CONGRESO DE LOS DIPUTADOS – LISTADO DE DIPUTADOS – XIV Legislatura,Congreso de los Diputados - Organización de la Camara - Búsqueda de diputados y declaraciones oficiales. https://www.congreso.es/es/busqueda-de-diputados,"Contiene el listado de diputados que formaron parte del Congreso durante la XIV Legislatura, incluyendo información identificativa, grupo parlamentario, partido político, circunscripción, enlaces a la ficha oficial y otros metadatos utilizados para integrar el resto de conjuntos de datos de Integrity Watch.",NA,Nacional (España) ,2019 - 2023 (XIV Legislatura) ,No se actualiza (histórica),Refleja la composición parlamentaria correspondiente a la XIV Legislatura. Los cambios producidos tras la finalización de la legislatura no se encuentran incorporados.,https://www.integritywatch.es/data/downloadable/diputados_list_2023.csv,diputados_list_YEAR_csv
+diputados_list_2026.csv,CONGRESO DE LOS DIPUTADOS – LISTADO DE DIPUTADOS – XV Legislatura,Congreso de los Diputados - Organización de la Camara - Búsqueda de diputados y declaraciones oficiales. https://www.congreso.es/es/busqueda-de-diputados,"Contiene el listado de diputados que formaron parte del Congreso durante la XV Legislatura, incluyendo información identificativa, grupo parlamentario, partido político, circunscripción, enlaces a la ficha oficial y otros metadatos utilizados para integrar el resto de conjuntos de datos de Integrity Watch.",NA,Nacional (España) ,2023 – actualidad (XV Legislatura) ,Según disponibilidad de nuevas publicaciones oficiales,Refleja la composición parlamentaria correspondiente a la XV Legislatura. Los cambios producidos tras la finalización de la legislatura no se encuentran incorporados.,https://www.integritywatch.es/data/downloadable/diputados_list_2026.csv,diputados_list_YEAR_csv
+DiputadosActivos_2023.json,CONGRESO DE LOS DIPUTADOS – DIPUTADOS ACTIVOS – XIV Legislatura,Congreso de los Diputados - Organización de la Camara - Búsqueda de diputados y declaraciones oficiales. https://www.congreso.es/es/busqueda-de-diputados,"El conjunto de datos contiene la relación de diputados activos del Congreso de los Diputados durante la XIV Legislatura, incluyendo información biográfica básica, grupo parlamentario, partido político, circunscripción, fechas de adquisición de la condición de diputado y otros datos públicos publicados por el Congreso.",NA,Nacional (España) ,2019 - 2023 (XIV Legislatura) ,No se actualiza (histórica),Los datos reflejan la información publicada por el Congreso para los diputados en activo durante la XIV Legislatura. La disponibilidad y el nivel de detalle dependen de la información publicada oficialmente.,https://www.integritywatch.es/data/downloadable/DiputadosActivos_2023.json,DiputadosActivos_YEAR_json
+DiputadosActivos_2026.json,CONGRESO DE LOS DIPUTADOS – DIPUTADOS ACTIVOS – XV Legislatura,Congreso de los Diputados - Organización de la Camara - Búsqueda de diputados y declaraciones oficiales. https://www.congreso.es/es/busqueda-de-diputados,"El conjunto de datos contiene la relación de diputados activos del Congreso de los Diputados durante la XV Legislatura, incluyendo información biográfica básica, grupo parlamentario, partido político, circunscripción, fechas de adquisición de la condición de diputado y otros datos públicos publicados por el Congreso.",NA,Nacional (España) ,2023 – actualidad (XV Legislatura) ,Según disponibilidad de nuevas publicaciones oficiales,Los datos reflejan la información publicada por el Congreso para los diputados en activo durante la XV Legislatura. La disponibilidad y el nivel de detalle dependen de la información publicada oficialmente.,https://www.integritywatch.es/data/downloadable/DiputadosActivos_2026.json,DiputadosActivos_YEAR_json
+docacteco_2023.json,CONGRESO DE LOS DIPUTADOS – DECLARACIONES DE ACTIVIDADES E INTERESES ECONÓMICOS – XIV Legislatura,"Congreso de los Diputados - Organización de la Camara - Búsqueda de diputados y declaraciones oficiales. 
+
+https://www.congreso.es/es/busqueda-de-diputados 
+","El conjunto de datos recopila la información pública contenida en las declaraciones de intereses económicos y actividades presentadas por los diputados y diputadas del Congreso de los Diputados durante la XIV Legislatura.
+
+La información tiene como finalidad reforzar la transparencia institucional, prevenir conflictos de interés y facilitar el control ciudadano sobre las actividades económicas, profesionales y societarias de los representantes públicos.
+
+Entre los elementos que pueden encontrarse en las declaraciones se incluyen, entre otros:
+Actividades profesionales, laborales o mercantiles desempeñadas antes o durante el mandato parlamentario. 
+Cargos en empresas, fundaciones, asociaciones u otras entidades públicas o privadas. 
+Participaciones en sociedades mercantiles o entidades económicas. 
+Actividades susceptibles de generar ingresos o beneficios económicos. 
+Actividades compatibles autorizadas por el Congreso de los Diputados. 
+Intereses económicos directos o indirectos declarados por la persona diputada. 
+Vinculación con órganos de administración, asesoramiento o dirección de entidades. 
+Fecha de presentación, modificación o actualización de la declaración. 
+
+Las declaraciones son presentadas individualmente por cada diputado/a y publicadas por el Congreso conforme a la normativa parlamentaria sobre incompatibilidades, transparencia y conflictos de interés.
+
+","La publicación y recopilación de esta información se fundamenta principalmente en las siguientes disposiciones:
+Constitución Española de 1978 
+Artículo 71 y principios generales de responsabilidad y funcionamiento parlamentario. 
+Reglamento del Congreso de los Diputados 
+Regula las obligaciones de los diputados relativas a incompatibilidades y declaraciones de actividades e intereses económicos. 
+Ley Orgánica 5/1985, de Régimen Electoral General (LOREG) 
+Contiene disposiciones relativas al estatuto de los representantes públicos y régimen de incompatibilidades. 
+Ley 19/2013, de transparencia, acceso a la información pública y buen gobierno 
+Establece obligaciones generales de publicidad activa para las instituciones públicas.
+",Nacional (España) ,2019 - 2023 (XIV Legislatura) ,No se actualiza (histórica),"Los datos dependen de las declaraciones realizadas por cada diputado/a y de las actualizaciones efectuadas durante la legislatura. 
+Puede existir heterogeneidad en el nivel de detalle o en el formato de determinadas declaraciones. 
+Algunas variables pueden contener valores incompletos, no declarados o categorizados de forma distinta según el formulario presentado. 
+Los datos cambian con el inicio de nuevas legislaturas o con modificaciones en la composición del Congreso. 
+",https://www.integritywatch.es/data/downloadable/docacteco_2023.json,docacteco_YEAR_json
+docacteco_2026.json,"CONGRESO DE LOS DIPUTADOS - DECLARACIONES DE INTERESES ECONOMICOS 
+legislatura XV, actualizada a fecha de 30 de agosto de 2026
+","Congreso de los Diputados - Organización de la Camara - Búsqueda de diputados y declaraciones oficiales. 
+
+https://www.congreso.es/es/busqueda-de-diputados 
+","El conjunto de datos recopila la información pública contenida en las declaraciones de intereses económicos y actividades presentadas por los diputados y diputadas del Congreso de los Diputados durante la XV Legislatura.
+
+La información tiene como finalidad reforzar la transparencia institucional, prevenir conflictos de interés y facilitar el control ciudadano sobre las actividades económicas, profesionales y societarias de los representantes públicos.
+
+Entre los elementos que pueden encontrarse en las declaraciones se incluyen, entre otros:
+Actividades profesionales, laborales o mercantiles desempeñadas antes o durante el mandato parlamentario. 
+Cargos en empresas, fundaciones, asociaciones u otras entidades públicas o privadas. 
+Participaciones en sociedades mercantiles o entidades económicas. 
+Actividades susceptibles de generar ingresos o beneficios económicos. 
+Actividades compatibles autorizadas por el Congreso de los Diputados. 
+Intereses económicos directos o indirectos declarados por la persona diputada. 
+Vinculación con órganos de administración, asesoramiento o dirección de entidades. 
+Fecha de presentación, modificación o actualización de la declaración. 
+
+Las declaraciones son presentadas individualmente por cada diputado/a y publicadas por el Congreso conforme a la normativa parlamentaria sobre incompatibilidades, transparencia y conflictos de interés.
+
+","La publicación y recopilación de esta información se fundamenta principalmente en las siguientes disposiciones:
+Constitución Española de 1978 
+Artículo 71 y principios generales de responsabilidad y funcionamiento parlamentario. 
+Reglamento del Congreso de los Diputados 
+Regula las obligaciones de los diputados relativas a incompatibilidades y declaraciones de actividades e intereses económicos. 
+Ley Orgánica 5/1985, de Régimen Electoral General (LOREG) 
+Contiene disposiciones relativas al estatuto de los representantes públicos y régimen de incompatibilidades. 
+Ley 19/2013, de transparencia, acceso a la información pública y buen gobierno 
+Establece obligaciones generales de publicidad activa para las instituciones públicas.
+",Nacional (España) ,2025 – actualidad (XV Legislatura) ,Según disponibilidad de nuevas publicaciones oficiales,"Los datos dependen de las declaraciones realizadas por cada diputado/a y de las actualizaciones efectuadas durante la legislatura. 
+Puede existir heterogeneidad en el nivel de detalle o en el formato de determinadas declaraciones. 
+Algunas variables pueden contener valores incompletos, no declarados o categorizados de forma distinta según el formulario presentado. 
+Los datos cambian con el inicio de nuevas legislaturas o con modificaciones en la composición del Congreso. 
+",https://www.integritywatch.es/data/downloadable/docacteco_2026.json,docacteco_YEAR_json
+senators_bienes_y_rentas_2020.json,SENADO DE ESPAÑA – DECLARACIONES DE BIENES Y RENTAS – XIV Legislatura,"Senado de España – Senadores y declaraciones oficiales 
+
+https://www.senado.es/web/composicionorganizacion/senadores/composicionsenado/consultaordenalfabetico/index.html?id=A&#letra 
+","El conjunto de datos recopila la información pública contenida en las declaraciones de bienes patrimoniales y rentas presentadas por los senadores y senadoras del Senado de España durante la XIV Legislatura.
+
+La información permite conocer, de manera estandarizada, determinados aspectos de la situación patrimonial y económica de los representantes de la Cámara Alta, con el objetivo de fortalecer la transparencia institucional, la rendición de cuentas y el control público sobre posibles conflictos de interés.
+
+Entre los elementos que pueden encontrarse en las declaraciones se incluyen, entre otros:
+Bienes inmuebles y porcentaje de titularidad. 
+Depósitos bancarios, cuentas corrientes y otros activos financieros. 
+Acciones, participaciones societarias y fondos de inversión. 
+Vehículos y otros bienes patrimoniales relevantes. 
+Créditos, préstamos e hipotecas pendientes. 
+Rentas, ingresos y percepciones económicas declaradas. 
+Actividades profesionales o económicas compatibles con el cargo parlamentario. 
+Información relativa a dietas, indemnizaciones u otras percepciones institucionales cuando corresponda.
+Fecha de presentación, modificación o actualización de la declaración. 
+
+Las declaraciones son presentadas individualmente por cada senador/a y publicadas por el Senado conforme a la normativa parlamentaria sobre transparencia, incompatibilidades y publicidad institucional.
+","La publicación y recopilación de esta información se fundamenta principalmente en las siguientes disposiciones:
+Constitución Española de 1978 
+Establece los principios generales de responsabilidad pública y funcionamiento de las Cortes Generales. 
+Reglamento del Senado 
+Regula las obligaciones de los senadores relativas a incompatibilidades, actividades y declaraciones patrimoniales. 
+Ley Orgánica 5/1985, de Régimen Electoral General (LOREG) 
+Contiene disposiciones vinculadas al estatuto de los representantes públicos y al régimen de incompatibilidades. 
+Ley 19/2013, de transparencia, acceso a la información pública y buen gobierno 
+Establece obligaciones generales de publicidad activa para las instituciones públicas.
+",Nacional (España) ,2019 - 2020 (XIV Legislatura) ,No se actualiza (histórica),"Los datos dependen de las declaraciones realizadas por cada senador/a y de las actualizaciones efectuadas durante la legislatura. 
+Puede existir heterogeneidad en el nivel de detalle o en el formato de determinadas declaraciones. 
+Algunas variables pueden contener valores incompletos, no declarados o categorizados de forma distinta según el formulario parlamentario utilizado. 
+La publicación original puede encontrarse en formatos no estructurados o en documentos PDF, lo que puede requerir procesos adicionales de extracción y normalización de datos.
+",https://www.integritywatch.es/data/downloadable/senators_bienes_y_rentas_2020.json,senators_bienes_y_rentas_YEAR_json
+senators_bienes_y_rentas_2023.json,SENADO DE ESPAÑA – DECLARACIONES DE BIENES Y RENTAS – XIV Legislatura,"Senado de España – Senadores y declaraciones oficiales 
+
+https://www.senado.es/web/composicionorganizacion/senadores/composicionsenado/consultaordenalfabetico/index.html?id=A&#letra 
+","El conjunto de datos recopila la información pública contenida en las declaraciones de bienes patrimoniales y rentas presentadas por los senadores y senadoras del Senado de España durante la XIV Legislatura.
+
+La información permite conocer, de manera estandarizada, determinados aspectos de la situación patrimonial y económica de los representantes de la Cámara Alta, con el objetivo de fortalecer la transparencia institucional, la rendición de cuentas y el control público sobre posibles conflictos de interés.
+
+Entre los elementos que pueden encontrarse en las declaraciones se incluyen, entre otros:
+Bienes inmuebles y porcentaje de titularidad. 
+Depósitos bancarios, cuentas corrientes y otros activos financieros. 
+Acciones, participaciones societarias y fondos de inversión. 
+Vehículos y otros bienes patrimoniales relevantes. 
+Créditos, préstamos e hipotecas pendientes. 
+Rentas, ingresos y percepciones económicas declaradas. 
+Actividades profesionales o económicas compatibles con el cargo parlamentario. 
+Información relativa a dietas, indemnizaciones u otras percepciones institucionales cuando corresponda.
+Fecha de presentación, modificación o actualización de la declaración. 
+
+Las declaraciones son presentadas individualmente por cada senador/a y publicadas por el Senado conforme a la normativa parlamentaria sobre transparencia, incompatibilidades y publicidad institucional.
+","La publicación y recopilación de esta información se fundamenta principalmente en las siguientes disposiciones:
+Constitución Española de 1978 
+Establece los principios generales de responsabilidad pública y funcionamiento de las Cortes Generales. 
+Reglamento del Senado 
+Regula las obligaciones de los senadores relativas a incompatibilidades, actividades y declaraciones patrimoniales. 
+Ley Orgánica 5/1985, de Régimen Electoral General (LOREG) 
+Contiene disposiciones vinculadas al estatuto de los representantes públicos y al régimen de incompatibilidades. 
+Ley 19/2013, de transparencia, acceso a la información pública y buen gobierno 
+Establece obligaciones generales de publicidad activa para las instituciones públicas.
+",Nacional (España) ,2020- 2023 (XIV Legislatura) ,No se actualiza (histórica),"Los datos dependen de las declaraciones realizadas por cada senador/a y de las actualizaciones efectuadas durante la legislatura. 
+Puede existir heterogeneidad en el nivel de detalle o en el formato de determinadas declaraciones. 
+Algunas variables pueden contener valores incompletos, no declarados o categorizados de forma distinta según el formulario parlamentario utilizado. 
+La publicación original puede encontrarse en formatos no estructurados o en documentos PDF, lo que puede requerir procesos adicionales de extracción y normalización de datos.
+",https://www.integritywatch.es/data/downloadable/senators_bienes_y_rentas_2023.json,senators_bienes_y_rentas_YEAR_json
+senators_bienes_y_rentas_2026.json,"SENADO DE ESPAÑA  - DECLARACIONES DE BIENES Y RENTAS
+legislatura XV, actualizada a fecha de 30 de agosto de 2026
+","Senado de España – Senadores y declaraciones oficiales 
+
+https://www.senado.es/web/composicionorganizacion/senadores/composicionsenado/consultaordenalfabetico/index.html?id=A&#letra 
+","El conjunto de datos recopila la información pública contenida en las declaraciones de bienes patrimoniales y rentas presentadas por los senadores y senadoras del Senado de España durante la XV Legislatura.
+
+La información permite conocer, de manera estandarizada, determinados aspectos de la situación patrimonial y económica de los representantes de la Cámara Alta, con el objetivo de fortalecer la transparencia institucional, la rendición de cuentas y el control público sobre posibles conflictos de interés.
+
+Entre los elementos que pueden encontrarse en las declaraciones se incluyen, entre otros:
+Bienes inmuebles y porcentaje de titularidad. 
+Depósitos bancarios, cuentas corrientes y otros activos financieros. 
+Acciones, participaciones societarias y fondos de inversión. 
+Vehículos y otros bienes patrimoniales relevantes. 
+Créditos, préstamos e hipotecas pendientes. 
+Rentas, ingresos y percepciones económicas declaradas. 
+Actividades profesionales o económicas compatibles con el cargo parlamentario. 
+Información relativa a dietas, indemnizaciones u otras percepciones institucionales cuando corresponda.
+Fecha de presentación, modificación o actualización de la declaración. 
+
+Las declaraciones son presentadas individualmente por cada senador/a y publicadas por el Senado conforme a la normativa parlamentaria sobre transparencia, incompatibilidades y publicidad institucional.
+","La publicación y recopilación de esta información se fundamenta principalmente en las siguientes disposiciones:
+Constitución Española de 1978 
+Establece los principios generales de responsabilidad pública y funcionamiento de las Cortes Generales. 
+Reglamento del Senado 
+Regula las obligaciones de los senadores relativas a incompatibilidades, actividades y declaraciones patrimoniales. 
+Ley Orgánica 5/1985, de Régimen Electoral General (LOREG) 
+Contiene disposiciones vinculadas al estatuto de los representantes públicos y al régimen de incompatibilidades. 
+Ley 19/2013, de transparencia, acceso a la información pública y buen gobierno 
+Establece obligaciones generales de publicidad activa para las instituciones públicas.
+",Nacional (España),2023 – actualidad (XV Legislatura) ,Según disponibilidad de nuevas publicaciones oficiales,"Los datos dependen de las declaraciones realizadas por cada senador/a y de las actualizaciones efectuadas durante la legislatura. 
+Puede existir heterogeneidad en el nivel de detalle o en el formato de determinadas declaraciones. 
+Algunas variables pueden contener valores incompletos, no declarados o categorizados de forma distinta según el formulario parlamentario utilizado. 
+La publicación original puede encontrarse en formatos no estructurados o en documentos PDF, lo que puede requerir procesos adicionales de extracción y normalización de datos.
+",https://www.integritywatch.es/data/downloadable/senators_bienes_y_rentas_2026.json,senators_bienes_y_rentas_YEAR_json
+senators_intereses_economicos_2026.json,"SENADO DE ESPAÑA - DECLARACIONES DE INTERESES ECONOMICOS
+legislatura XV, actualizada a fecha de 30 de agosto de 2025
+","Senado de España – Senadores y declaraciones oficiales 
+
+https://www.senado.es/web/composicionorganizacion/senadores/composicionsenado/consultaordenalfabetico/index.html?id=A&#letra 
+","El conjunto de datos recopila la información pública contenida en las declaraciones de intereses económicos y actividades presentadas por los senadores y senadoras del Senado de España durante la XV Legislatura.
+
+La información tiene como finalidad reforzar la transparencia institucional, facilitar la rendición de cuentas y prevenir posibles conflictos de interés derivados de actividades económicas, profesionales o societarias desarrolladas por los representantes públicos de la Cámara Alta.
+
+Entre los elementos que pueden encontrarse en las declaraciones se incluyen, entre otros:
+Actividades profesionales, laborales o mercantiles desempeñadas antes o durante el mandato parlamentario. 
+Cargos en empresas, fundaciones, asociaciones u otras entidades públicas o privadas. 
+Participaciones en sociedades mercantiles o entidades económicas. 
+Actividades susceptibles de generar ingresos o beneficios económicos. 
+Actividades compatibles autorizadas por el Senado. 
+Intereses económicos directos o indirectos declarados por la persona senadora. 
+Vinculación con órganos de administración, dirección o asesoramiento de entidades públicas o privadas.
+Fecha de presentación, modificación o actualización de la declaración. 
+
+Las declaraciones son presentadas individualmente por cada senador/a y publicadas por el Senado conforme a la normativa parlamentaria sobre incompatibilidades, transparencia y prevención de conflictos de interés.
+","La publicación y recopilación de esta información se fundamenta principalmente en las siguientes disposiciones:
+Constitución Española de 1978 
+Establece los principios generales de responsabilidad pública y funcionamiento de las Cortes Generales. 
+Reglamento del Senado 
+Regula las obligaciones de los senadores relativas a incompatibilidades, actividades y declaraciones patrimoniales. 
+Ley Orgánica 5/1985, de Régimen Electoral General (LOREG) 
+Contiene disposiciones vinculadas al estatuto de los representantes públicos y al régimen de incompatibilidades. 
+Ley 19/2013, de transparencia, acceso a la información pública y buen gobierno 
+Establece obligaciones generales de publicidad activa para las instituciones públicas.
+",Nacional (España),2023 – actualidad (XV Legislatura) ,Según disponibilidad de nuevas publicaciones oficiales,"Los datos dependen de las declaraciones realizadas por cada senador/a y de las actualizaciones efectuadas durante la legislatura. 
+Puede existir heterogeneidad en el nivel de detalle o en el formato de determinadas declaraciones. 
+Algunas variables pueden contener valores incompletos, no declarados o categorizados de forma distinta según el formulario parlamentario utilizado. 
+La publicación original puede encontrarse en formatos no estructurados o en documentos PDF, lo que puede requerir procesos adicionales de extracción y normalización de datos.
+",https://www.integritywatch.es/data/downloadable/senators_intereses_economicos_2026.json,senators_intereses_economicos_YEAR_json
+senators_list_2020.csv,SENADO DE ESPAÑA – LISTADO DE SENADORES – XIV Legislatura,"Senado de España – Senadores y declaraciones oficiales 
+
+https://www.senado.es/web/composicionorganizacion/senadores/composicionsenado/consultaordenalfabetico/index.html?id=A&#letra 
+","Contiene el listado de senadores correspondientes a la XIV Legislatura, incluyendo nombre, grupo parlamentario, legislatura, identificador oficial, enlaces a la ficha parlamentaria y a las declaraciones públicas de bienes y rentas.",NA,Nacional (España),2019- 2020 (XIV Legislatura) ,No se actualiza (histórica),Refleja la composición del Senado durante la XIV Legislatura. Los datos proceden de la información oficial publicada por el Senado.,https://www.integritywatch.es/data/downloadable/senators_list_2020.csv,senators_list_2020_csv
+senators_list_2023.csv,SENADO DE ESPAÑA – LISTADO DE SENADORES – XIV Legislatura,"Senado de España – Senadores y declaraciones oficiales 
+
+https://www.senado.es/web/composicionorganizacion/senadores/composicionsenado/consultaordenalfabetico/index.html?id=A&#letra 
+","Contiene el listado de senadores correspondientes a la XIV Legislatura, incluyendo nombre, grupo parlamentario, legislatura, identificador oficial, enlaces a la ficha parlamentaria y a las declaraciones públicas de bienes y rentas.",NA,Nacional (España),2020- 2023 (XIV Legislatura) ,No se actualiza (histórica),Refleja la composición del Senado durante la XIV Legislatura. Los datos proceden de la información oficial publicada por el Senado.,https://www.integritywatch.es/data/downloadable/senators_list_2020.csv,senators_list_YEAR_csv
+senators_list_2026.csv,SENADO DE ESPAÑA – LISTADO DE SENADORES – XV Legislatura,"Senado de España – Senadores y declaraciones oficiales 
+
+https://www.senado.es/web/composicionorganizacion/senadores/composicionsenado/consultaordenalfabetico/index.html?id=A&#letra 
+","Contiene el listado de senadores correspondientes a la XV Legislatura, incluyendo nombre, grupo parlamentario, legislatura, identificador oficial, enlaces a la ficha parlamentaria y a las declaraciones públicas de bienes y rentas.",NA,Nacional (España),2023 – actualidad (XV Legislatura) ,Según disponibilidad de nuevas publicaciones oficiales,Refleja la composición del Senado durante la XV Legislatura. Los datos proceden de la información oficial publicada por el Senado.,https://www.integritywatch.es/data/downloadable/senators_list_2026.csv,senators_list_YEAR_csv

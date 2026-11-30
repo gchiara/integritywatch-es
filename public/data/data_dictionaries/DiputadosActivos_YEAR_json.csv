@@ -1,0 +1,28 @@
+parameter_path,parameter_name,parameter_type,description,notes_limitations,source
+[],[],List,Lista de diputados. Cada elemento corresponde a un diputado e incluye los parámetros descritos a continuación.,Los datos corresponden a la información publicada oficialmente por el Congreso de los Diputados. La lista puede no reflejar cambios recientes hasta que sean publicados en la fuente oficial.,"Congreso de los Diputados – Ficha oficial del diputado.
+
+https://www.congreso.es/gl/busqueda-de-diputados"
+[].BIOGRAFIA,BIOGRAFIA,Text,"Información biográfica del diputado o diputada, incluyendo su formación académica y trayectoria profesional, según la información publicada por el Congreso.","La extensión y el nivel de detalle varían entre diputados, ya que dependen de la información proporcionada y publicada por el Congreso.","Congreso de los Diputados – Ficha oficial del diputado.
+
+https://www.congreso.es/gl/busqueda-de-diputados"
+[].CIRCUNSCRIPCION,CIRCUNSCRIPCION,Text,Circunscripción electoral por la que fue elegido el diputado o diputada.,Corresponde a la circunscripción vigente en la legislatura actual.,"Congreso de los Diputados – Ficha oficial del diputado.
+
+https://www.congreso.es/gl/busqueda-de-diputados"
+[].FECHAALTA,FECHAALTA,Date,Fecha en la que el diputado o diputada adquirió la condición de miembro del Congreso.,La fecha corresponde al registro oficial publicado por el Congreso.,"Congreso de los Diputados – Ficha oficial del diputado.
+
+https://www.congreso.es/gl/busqueda-de-diputados"
+[].FECHAALTAENGRUPOPARLAMENTARIO,FECHAALTAENGRUPOPARLAMENTARIO,Date,Fecha en la que el diputado o diputada se incorporó a su grupo parlamentario.,La fecha corresponde al registro oficial publicado por el Congreso.,"Congreso de los Diputados – Ficha oficial del diputado.
+
+https://www.congreso.es/gl/busqueda-de-diputados"
+[].FECHACONDICIONPLENA,FECHACONDICIONPLENA,Date,Fecha en la que el diputado o diputada adquirió plenamente su condición parlamentaria. ,Corresponde a la información oficial publicada por el Congreso.,"Congreso de los Diputados – Ficha oficial del diputado.
+
+https://www.congreso.es/gl/busqueda-de-diputados"
+[].FORMACIONELECTORAL,FORMACIONELECTORAL,Text,Formación política o candidatura electoral con la que el diputado o diputada resultó elegido.,Refleja la candidatura electoral de origen y puede no coincidir con la afiliación política actual en caso de cambios posteriores.,"Congreso de los Diputados – Ficha oficial del diputado.
+
+https://www.congreso.es/gl/busqueda-de-diputados"
+[].GRUPOPARLAMENTARIO,GRUPOPARLAMENTARIO,Text,Grupo parlamentario al que pertenece el diputado o diputada.,El grupo parlamentario puede cambiar durante la legislatura; la información depende de las actualizaciones oficiales.,"Congreso de los Diputados – Ficha oficial del diputado.
+
+https://www.congreso.es/gl/busqueda-de-diputados"
+[].NOMBRE,NOMBRE,Text,"Nombre completo del diputado o diputada, tal y como figura en los registros oficiales del Congreso.",Se presenta tal y como figura en los registros oficiales del Congreso de los Diputados.,"Congreso de los Diputados – Ficha oficial del diputado.
+
+https://www.congreso.es/gl/busqueda-de-diputados"

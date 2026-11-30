@@ -1,0 +1,40 @@
+parameter_path,parameter_name,parameter_type,description,notes_limitations,source
+[],[],List,Lista de declaraciones de bienes y rentas. Cada elemento representa la declaración presentada por un senador o una senadora.,La información corresponde a las declaraciones oficiales publicadas y puede actualizarse durante la legislatura.,Declaración de Bienes y Rentas.
+[].bienes[],bienes[],List,Lista de bienes inmuebles declarados.,Puede contener cero o más registros según la declaración presentada.,Declaración de Bienes y Rentas.
+[].bienes[].bienes,bienes,Text,Categoría del bien inmueble declarado.,Corresponde a la clasificación utilizada en la declaración oficial.,Declaración de Bienes y Rentas.
+[].bienes[].clase,clase,Text,Tipo o clase del bien inmueble declarado.,Se reproduce tal y como figura en la declaración oficial.,Declaración de Bienes y Rentas.
+[].bienes[].derecho_titulo,derecho_titulo,Text,Régimen jurídico o título de propiedad del bien declarado.,Puede incluir porcentajes de titularidad u otras modalidades de adquisición.,Declaración de Bienes y Rentas.
+[].bienes[].fecha,fecha,Date,Año o fecha de adquisición del bien inmueble.,El formato puede variar según la declaración oficial.,Declaración de Bienes y Rentas.
+[].bienes[].situacion,situacion,Text,Ubicación del bien inmueble declarado.,El nivel de detalle depende de la información publicada en la declaración.,Declaración de Bienes y Rentas.
+[].cantidad_pagada_por_irpf,cantidad_pagada_por_irpf,Numeric,Importe pagado en concepto del Impuesto sobre la Renta de las Personas Físicas (IRPF).,Corresponde al importe declarado por el diputado y puede expresarse con distintos formatos numéricos.,Declaración de Bienes y Rentas.
+[].depositos[],depositos[],List,Lista de depósitos bancarios o cuentas declaradas.,Puede contener uno o varios registros según la declaración presentada.,Declaración de Bienes y Rentas.
+[].depositos[].depositos,depositos,Text,Descripción del depósito o cuenta bancaria declarada.,Se muestra tal y como figura en la declaración oficial.,Declaración de Bienes y Rentas.
+[].depositos[].saldo,saldo,Numeric,Saldo declarado del depósito o cuenta bancaria.,Corresponde al importe declarado en la fecha de presentación.,Declaración de Bienes y Rentas.
+[].details,details,Object,Información general asociada al senador o la senadora y a la declaración.,Agrupa datos personales y parlamentarios relacionados con la declaración.,Declaración de Bienes y Rentas.
+[].details.circunscripcion,circunscripcion,Text,Circunscripción por la que fue elegido el senador o la senadora.,Corresponde a la legislatura vigente en el momento de la declaración.,Declaración de Bienes y Rentas.
+[].details.estado_civil,estado_civil,Text,Estado civil declarado por el senador o la senadora.,Se incluye únicamente cuando aparece en la declaración oficial.,Declaración de Bienes y Rentas.
+[].details.fecha_eleccion,fecha_eleccion,Text,Fecha de la elección correspondiente al mandato parlamentario.,Se reproduce conforme al formato publicado en la declaración.,Declaración de Bienes y Rentas.
+[].details.fecha_entrada,fecha_entrada,Date,Fecha de incorporación al Senado.,Corresponde a la información oficial publicada.,Declaración de Bienes y Rentas.
+[].details.regimen_matrimonial,regimen_matrimonial,Text,Régimen económico matrimonial declarado.,Solo se informa cuando figura en la declaración oficial.,Declaración de Bienes y Rentas.
+[].deudas[],deudas[],List,"Lista de préstamos, créditos y otras deudas declaradas.",Se reproduce conforme al texto publicado en la declaración oficial.,Declaración de Bienes y Rentas.
+[].deudas[].fecha,fecha,Text,Fecha o año asociado a la deuda declarada.,Se reproduce conforme al texto publicado en la declaración oficial.,Declaración de Bienes y Rentas.
+[].deudas[].importe_concedido,importe_concedido,Text,Importe inicialmente concedido del préstamo o deuda.,Se reproduce conforme al texto publicado en la declaración oficial.,Declaración de Bienes y Rentas.
+[].deudas[].prestamos,prestamos,Text,Tipo o descripción de la deuda o préstamo declarado.,Se reproduce conforme al texto publicado en la declaración oficial.,Declaración de Bienes y Rentas.
+[].deudas[].saldo_pendiente,saldo_pendiente,Numeric,Saldo pendiente de la deuda en el momento de la declaración.,Se reproduce conforme al texto publicado en la declaración oficial.,Declaración de Bienes y Rentas.
+[].legis_id,legis_id,Text,Identificador interno de la legislatura y del registro de la declaración.,Es un identificador técnico utilizado para relacionar registros y no constituye un identificador oficial del diputado.,Declaración de Bienes y Rentas.
+[].name,name,Text,Nombre completo del senador o la senadora que presenta la declaración.,Se presenta tal y como figura en la declaración oficial.,Declaración de Bienes y Rentas.
+[].observaciones,observaciones,Text,Observaciones o comentarios adicionales incluidos en la declaración.,Puede contener texto libre o estar vacío cuando no existen observaciones.,Declaración de Bienes y Rentas.
+[].otros[],otros[],List,Lista de otros bienes o derechos declarados que no pertenecen a las categorías principales.,Puede contener cero o más registros según la declaración presentada.,Declaración de Bienes y Rentas.
+[].otros[].descripcion,descripcion,Text,"Descripción del bien, derecho o activo declarado.",Se reproduce tal y como figura en la declaración oficial.,Declaración de Bienes y Rentas.
+[].otros[].valor,valor,Numeric,Valor declarado del bien o derecho.,Se reproduce tal y como figura en la declaración oficial.,Declaración de Bienes y Rentas.
+[].otros_bienes[],otros_bienes[],List,Lista de otros activos financieros o patrimoniales declarados.,Se reproduce tal y como figura en la declaración oficial.,Declaración de Bienes y Rentas.
+[].otros_bienes[].clase,clase,Text,Categoría del activo financiero o patrimonial declarado.,Se reproduce tal y como figura en la declaración oficial.,Declaración de Bienes y Rentas.
+[].otros_bienes[].descripcion,descripcion,Text,Descripción del activo financiero o patrimonial declarado.,Se reproduce tal y como figura en la declaración oficial.,Declaración de Bienes y Rentas.
+[].otros_bienes[].valor,valor,Numeric,Valor declarado del activo financiero o patrimonial.,Se reproduce tal y como figura en la declaración oficial.,Declaración de Bienes y Rentas.
+[].rentas[],rentas[],List,Lista de ingresos o rentas declaradas.,Se reproduce tal y como figura en la declaración oficial.,Declaración de Bienes y Rentas.
+[].rentas[].concepto,concepto,Text,Concepto o categoría del ingreso declarado.,Corresponde a la clasificación utilizada en la declaración oficial.,Declaración de Bienes y Rentas.
+[].rentas[].euros,euros,Numeric,Importe del ingreso declarado en euros.,Corresponde al valor declarado por el diputado.,Declaración de Bienes y Rentas.
+[].rentas[].procedencia,procedencia,Text,Procedencia o origen del ingreso declarado.,Se reproduce conforme al texto publicado en la declaración oficial.,Declaración de Bienes y Rentas.
+[].vehiculos[],vehiculos[],List,Lista de vehículos declarados.,Se reproduce tal y como figura en la declaración oficial.,Declaración de Bienes y Rentas.
+[].vehiculos[].descripcion,descripcion,Text,Descripción del vehículo declarado.,Se reproduce tal y como figura en la declaración oficial.,Declaración de Bienes y Rentas.
+[].vehiculos[].fecha,fecha,Date,Año o fecha de adquisición o matriculación del vehículo.,Se reproduce tal y como figura en la declaración oficial.,Declaración de Bienes y Rentas.
